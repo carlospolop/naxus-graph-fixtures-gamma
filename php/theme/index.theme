@@ -1,0 +1,1 @@
+<?php require_once __DIR__ . '/Service.theme'; function gamma_theme_main() { return (new GammaServicetheme())->read('health'); }

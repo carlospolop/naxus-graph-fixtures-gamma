@@ -1,0 +1,1 @@
+<?php require_once __DIR__ . '/Service.php8'; function gamma_php8_main() { return (new GammaServicephp8())->read('health'); }

@@ -1,0 +1,1 @@
+<?php require_once __DIR__ . '/Store.module'; class GammaServicemodule { public function read($key) { return (new GammaStoremodule())->load($key); } }

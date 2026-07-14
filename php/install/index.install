@@ -1,0 +1,1 @@
+<?php require_once __DIR__ . '/Service.install'; function gamma_install_main() { return (new GammaServiceinstall())->read('health'); }

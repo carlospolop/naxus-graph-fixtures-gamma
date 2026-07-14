@@ -1,0 +1,1 @@
+<?php class GammaStoreinstall { public function load($key) { return 'gamma:' . $key; } }

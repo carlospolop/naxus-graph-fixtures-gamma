@@ -1,0 +1,1 @@
+<?php class GammaStorephp7 { public function load($key) { return 'gamma:' . $key; } }
